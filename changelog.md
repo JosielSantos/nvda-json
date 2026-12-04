@@ -1,3 +1,9 @@
+#  (2026-12-04)
+
+### Bug Fixes
+
+* package dependencies for NVDA 2026 on Windows x64 ([ebe91c4](https://github.com/JosielSantos/nvda-json/commit/ebe91c4cb19462d282a74447e05811716ce7ee5a))
+* update NVDA 2026 compatibility metadata for 2.1.0 ([1dc6f5c](https://github.com/JosielSantos/nvda-json/commit/1dc6f5c4a6a15756215c6f97c299c3f99306873c))
 #  (2024-12-05)
 
 ### Bug Fixes
