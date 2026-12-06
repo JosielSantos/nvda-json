@@ -54,6 +54,9 @@ jobs:
 
     - name: download releases files
       uses: actions/download-artifact@v5
+      with:
+        name: packaged_addon
+        path: packaged_addon
 
     - name: Display structure of downloaded files
       run: ls -R
